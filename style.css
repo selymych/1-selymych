@@ -1,0 +1,20 @@
+.container{
+    margin: 10px auto;
+    width: 200px;
+    box-shadow: 0 2px 4px black;
+    text-align: center;
+    border-radius: 5px;
+    padding-bottom: 10px;
+}
+.counter{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+button{
+    background-color: palegreen;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
